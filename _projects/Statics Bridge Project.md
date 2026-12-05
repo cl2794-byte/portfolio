@@ -28,8 +28,8 @@ This is how I solved the problem:
 I brainstormed and sketched several truss configurations based on my knowledge of the trusses we have explored in class and a google search of bridges.
 
 <figure>
-  <img src="{{ '/assets/images/truss-types.png' | relative_url }}" alt="Diagram of ten common bridge truss types, including Howe, Pratt, Warren, Whipple, Baltimore, Petit, and K-truss" width="700">
-  <figcaption>Common bridge truss configurations. Source: [add where you found it]</figcaption>
+  <img src=assets/images/image.png
+  <figcaption>Common bridge truss configurations. Source: [https://okbridges.wkinsler.com/technology/index.html</figcaption>
 </figure>
 
 
