@@ -1,11 +1,11 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Ithaca Bridge Portfolio ENGRD2020 
+description: developing a suitable truss design for a bridge in Ithaca.
 technologies:
   - MATLAB
   - Python
-featured: false   # change to true to always show this project on your home page
+featured: true  
 image: /assets/images/function-graph.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
