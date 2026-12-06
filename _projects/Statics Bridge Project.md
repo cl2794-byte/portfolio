@@ -3,7 +3,7 @@ layout: project
 title: Ithaca Bridge Portfolio ENGRD2020 
 description: developing a suitable truss design for a bridge in Ithaca.
 technologies:
-  - Statics, Truss analysis, Material selection]
+  - Statics, Truss analysis, Material selection
 
 featured: true  
 image: assets/images/bridge-render.png
@@ -46,7 +46,7 @@ This was my plan initial plan of how I would solve the problem:
 4) Work backwards to size each member based on their force 
 5) Repeat and iterate 
 
-[View my full hand calculations (PDF)]({ "/assets/files/statics-portfolio.pdf" | relative_url }})
+View my full hand calculations
 <iframe src="{{ "/assets/files/statics-portfolio.pdf" | relative_url }}" width="100%" height="800px"></iframe>
 
 
