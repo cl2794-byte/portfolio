@@ -22,15 +22,22 @@ Maximum allowable vertical deflection 25 mm
 Support conditions Pin and roller
 Structural configuration Planar, pin-jointed truss
 
-This is how I solved the problem:
+This was my plan of how I would solve the problem
+1) Set limits based on requirements
+2) Draw several truss configurations. 
+3) Find all the member forces using the method of joints or the method of sections
+4) Work backwards to size each member based on their force 
+5) Repeat and iterate 
 
-1) Brainstorming Truss Configurations
-I brainstormed and sketched several truss configurations based on my knowledge of the trusses we have explored in class and a google search of bridges.
+[View my full hand calculations (PDF)]({{ "/assets/statics-portfolio.pdf" | relative_url }})
+<iframe src="{{ "/assets/statics-portfolio.pdf" | relative_url }}" width="100%" height="800px"></iframe>
 
-<figure>
-  <img src=assets/images/image.png
-  <figcaption>Common bridge truss configurations. Source: [https://okbridges.wkinsler.com/technology/index.html</figcaption>
-</figure>
+
+
+
+
+
+
 
 
 
