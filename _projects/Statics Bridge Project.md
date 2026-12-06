@@ -3,8 +3,8 @@ layout: project
 title: Ithaca Bridge Portfolio ENGRD2020 
 description: developing a suitable truss design for a bridge in Ithaca.
 technologies:
-  - MATLAB
-  - Python
+  - Statics, Truss analysis, Material selection]
+
 featured: true  
 image: assets/images/bridge-render.png
 imagealt: 3D view of the aluminium Warren truss pedestrian bridge
@@ -46,8 +46,8 @@ This was my plan initial plan of how I would solve the problem:
 4) Work backwards to size each member based on their force 
 5) Repeat and iterate 
 
-[View my full hand calculations (PDF)]({{ "/assets/statics-portfolio.pdf" | relative_url }})
-<iframe src="{{ "/assets/statics-portfolio.pdf" | relative_url }}" width="100%" height="800px"></iframe>
+[View my full hand calculations (PDF)]({ "/assets/files/statics-portfolio.pdf" | relative_url }})
+<iframe src="{{ "/assets/files/statics-portfolio.pdf" | relative_url }}" width="100%" height="800px"></iframe>
 
 
 
